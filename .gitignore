@@ -1,0 +1,10 @@
+/go
+/cpp
+/.vscode
+/img
+/java
+/web
+*.csv
+test.txt
+/__pycache__
+*.db
